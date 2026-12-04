@@ -13,7 +13,7 @@ import os
 
 # The laptop's last words. The joke is that the line itself is what
 # the final percent gets spent on - a goodbye instead of saving work.
-LINE = "I'm spending my last one percent on this sentence instead of saving your work. Priorities."
+LINE = "One percent left. I could save your work, or I could dramatically narrate my own death. I chose drama."
 
 OUTPUT_PATH = "/output/entry.txt"
 
